@@ -1,5 +1,13 @@
 # Dosen Virtual - AI Bimbingan Skripsi
 
+## Tampilan Aplikasi
+
+![Tampilan aplikasi 1](Screenshots/DV-1.png)
+![Tampilan aplikasi 2](Screenshots/DV-2.png)
+![Tampilan aplikasi 3](Screenshots/DV-3.png)
+![Tampilan aplikasi 4](Screenshots/DV-4.png)
+![Tampilan aplikasi 5](Screenshots/DV-5.png)
+
 Dosen Virtual adalah chatbot berbasis AI yang membantu mahasiswa dalam proses penyusunan skripsi, mulai dari penentuan topik, perumusan judul, penyusunan arah pembahasan Bab 1 sampai Bab 5, hingga revisi bahasa akademik.
 
 Project ini dibuat sebagai Final Project program **AI Productivity and AI API Integration for Developers**.
