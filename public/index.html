@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dosen Virtual - AI Bimbingan Skripsi</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="sidebar-backdrop" class="sidebar-backdrop" hidden></div>
+  <main class="app">
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-scroll">
+      <div class="brand">
+        <div class="brand-main">
+          <div class="logo">DV</div>
+          <div>
+            <h1>Dosen Virtual</h1>
+            <p>AI Bimbingan Skripsi</p>
+          </div>
+        </div>
+        <button id="sidebar-close" class="sidebar-close" type="button" aria-label="Tutup menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <div class="panel">
+        <h2>Profil Mahasiswa</h2>
+
+        <label for="major">Jurusan / Program Studi</label>
+        <input id="major" type="text" placeholder="Contoh: Sistem Informasi" />
+
+        <label for="interest">Minat Topik</label>
+        <input id="interest" type="text" placeholder="Contoh: AI, pendidikan, e-government" />
+
+        <label for="method">Metode Penelitian</label>
+        <select id="method">
+          <option value="">Belum ditentukan</option>
+          <option value="Kualitatif">Kualitatif</option>
+          <option value="Kuantitatif">Kuantitatif</option>
+          <option value="Mixed Method">Mixed Method</option>
+          <option value="Rancang Bangun">Rancang Bangun</option>
+        </select>
+
+        <label for="title">Judul Sementara</label>
+        <textarea id="title" rows="3" placeholder="Tuliskan judul sementara jika sudah ada"></textarea>
+
+        <button id="save-profile" class="secondary-button">Simpan Profil</button>
+      </div>
+
+      <div class="panel">
+        <h2>Menu Cepat</h2>
+        <button class="quick-prompt" data-prompt="Tolong bantu saya menentukan 5 topik skripsi yang relevan berdasarkan jurusan dan minat saya.">
+          Cari Topik Skripsi
+        </button>
+        <button class="quick-prompt" data-prompt="Tolong bantu saya membuat 5 alternatif judul skripsi yang akademis dan realistis.">
+          Buat Judul Skripsi
+        </button>
+        <button class="quick-prompt" data-prompt="Tolong bantu susun kerangka Bab 1 skripsi, mulai dari latar belakang sampai sistematika penulisan.">
+          Bantu Bab 1
+        </button>
+        <button class="quick-prompt" data-prompt="Tolong bantu susun kerangka Bab 2 skripsi, termasuk kajian teori, penelitian terdahulu, dan kerangka berpikir.">
+          Bantu Bab 2
+        </button>
+        <button class="quick-prompt" data-prompt="Tolong bantu susun kerangka Bab 3 skripsi, termasuk metode penelitian, teknik pengumpulan data, dan teknik analisis data.">
+          Bantu Bab 3
+        </button>
+        <button class="quick-prompt" data-prompt="Tolong bantu jelaskan isi Bab 4 skripsi, terutama bagian hasil penelitian dan pembahasan.">
+          Bantu Bab 4
+        </button>
+        <button class="quick-prompt" data-prompt="Tolong bantu susun kerangka Bab 5 skripsi, termasuk kesimpulan dan saran.">
+          Bantu Bab 5
+        </button>
+        <button class="quick-prompt" data-prompt="Tolong bantu revisi kalimat saya agar menjadi lebih formal, akademis, dan mudah dipahami.">
+          Revisi Bahasa Akademik
+        </button>
+      </div>
+      </div>
+    </aside>
+
+    <section class="chat-section">
+      <header class="chat-header">
+        <div class="chat-header-main">
+          <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Buka menu" aria-controls="sidebar" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <div class="chat-title">
+            <div class="app-badge" aria-hidden="true">DV</div>
+            <h2>Dosen Virtual</h2>
+          </div>
+        </div>
+        <div class="chat-header-copy">
+          <p>Asisten akademik untuk penentuan topik, judul, dan penyusunan Bab 1–Bab 5.</p>
+        </div>
+        <button id="clear-chat" class="danger-button">Hapus Chat</button>
+      </header>
+
+      <div id="chat-box" class="chat-box">
+        <div class="message bot">
+          <div class="avatar">DV</div>
+          <div class="bubble">
+            <strong>Selamat datang.</strong>
+            <p>
+              Saya Dosen Virtual. Silakan isi profil mahasiswa terlebih dahulu,
+              lalu tanyakan kebutuhan bimbingan skripsi Anda, seperti penentuan topik,
+              judul, Bab 1, Bab 2, Bab 3, Bab 4, Bab 5, atau revisi bahasa akademik.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <form id="chat-form" class="chat-form">
+        <textarea
+          id="user-input"
+          rows="2"
+        ></textarea>
+        <button type="submit">Kirim</button>
+      </form>
+      <footer class="app-footer">Created by Ma'shum Abdul Jabbar</footer>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="script.js"></script>
+</body>
+</html>
